@@ -25,8 +25,6 @@ This repository includes information about software, data organization, and comm
 
 [Tunneling to an interactive node to use the full set of VSCode features on the server](https://github.com/dbaldridge-lab/htcf/blob/main/tunneling.md)
 
-[Python virtual environments (This needs rework. Suggest Conda packages when available)](https://github.com/dbaldridge-lab/htcf/blob/main/venv.md)
-
 [Running Jupyter Notebooks on the server using VSCode](https://github.com/dbaldridge-lab/htcf/blob/main/jupyter_vscode.md)  
 
 [Run R scripts from the command line](https://github.com/dbaldridge-lab/htcf/blob/main/using_R.md)
@@ -47,10 +45,8 @@ This repository includes information about software, data organization, and comm
 
 
 # <a name="documentslist"></a>Workflows
-[Nextflow HTCF config](https://nf-co.re/configs/wustl_htcf/)
+[Nextflow HTCF config](https://github.com/finjasygo/nf-core_rnaseq_config/blob/master/docs/wustl_htcf.md)
 
-# <a name="documentslist"></a>Miscellaneous
-[How do I access GitHub Copilot?](https://github.com/dbaldridge-lab/htcf/blob/main/copilot.md)
 
 
 
