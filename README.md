@@ -13,7 +13,19 @@ This repository includes information about software, data organization, and comm
 [Miscellaneous file storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
 
 
-# <a name="documentslist"></a>General Use
+# <a name="documentslist"></a>Data Storage
+
+[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
+
+[Storing raw and processed data files](https://github.com/dbaldridge-lab/htcf/blob/main/data_storage.md)
+
+[Establishing data provenance](https://github.com/dbaldridge-lab/htcf/blob/main/data_provenance.md)
+
+
+![image](https://github.com/user-attachments/assets/3ade22b8-d160-41cc-873c-f76585c65635)
+
+
+# <a name="documentslist"></a>Working on HTCF
 
 [Running jobs on HTCF](https://github.com/dbaldridge-lab/htcf/blob/main/htcf_access.md)  
 
@@ -28,20 +40,6 @@ This repository includes information about software, data organization, and comm
 [Managing software with Spack](https://github.com/dbaldridge-lab/htcf/blob/main/spack.md)
 
 [Managing software using Conda](https://github.com/dbaldridge-lab/htcf/blob/main/conda.md)
-
-
-
-# <a name="documentslist"></a>Data Storage
-
-[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
-
-[Storing raw and processed data files](https://github.com/dbaldridge-lab/htcf/blob/main/data_storage.md)
-
-[Establishing data provenance](https://github.com/dbaldridge-lab/htcf/blob/main/data_provenance.md)
-
-
-![image](https://github.com/user-attachments/assets/3ade22b8-d160-41cc-873c-f76585c65635)
-
 
 
 # <a name="documentslist"></a>Workflows
