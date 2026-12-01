@@ -2,8 +2,8 @@
 
 Using containers allows all computational personel to run the exact same Python, R, and bioinformatics tools without managing dependencies on each computer. See .devcontainer/devcontainer.json in this repo for an example `.devcontainer` configuration. 
 
-### Option A: WashU Students (GitHub Codespaces — Cloud)
-*Requires [GitHub Student Developer Pack](https://github.com) (free for WashU students).*
+### Option A: GitHub Codespaces — Cloud
+Free monthly quota is 120 core-hours per month and 15 GB of storage on GitHub Free. Students get 180 core-hours and 20 GB through GitHub Pro.
 1. Click the green **`<> Code`** button at the top of a project repo.
 2. Select the **Codespaces** tab and click **Create codespace on main**.
 3. Wait ~2 minutes for the environment to build. The repo will already be cloned and ready to push/pull.
