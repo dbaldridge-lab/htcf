@@ -10,14 +10,14 @@ This repository includes information about software, data organization, and comm
 
 [git and Github](https://github.com/dbaldridge-lab/htcf/blob/main/version_control.md)
 
-[Miscellaneous file storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
-
 
 # <a name="documentslist"></a>Data Storage
 
-[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
-
 [Storing raw and processed data files](https://github.com/dbaldridge-lab/htcf/blob/main/data_storage.md)
+
+[Miscellaneous file storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
+
+[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
 
 [Establishing data provenance](https://github.com/dbaldridge-lab/htcf/blob/main/data_provenance.md)
 
@@ -44,8 +44,14 @@ This repository includes information about software, data organization, and comm
 [Nextflow HTCF config](https://github.com/finjasygo/nf-core_rnaseq_config/blob/master/docs/wustl_htcf.md)
 
 
+# <a name="documentslist"></a>Working on RIS
+
+[RIS User documentation](https://washu.atlassian.net/wiki/spaces/RUD/overview?homepageId=1621885891)
 
 
+# <a name="documentslist"></a> All of Us Workbench
+
+[Getting Started](https://support.researchallofus.org/hc/en-us/articles/360039175232-Intro-to-the-All-of-Us-Researcher-Workbench)
 
 
 
