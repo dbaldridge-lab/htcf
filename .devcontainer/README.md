@@ -14,6 +14,8 @@ Free monthly quota is 120 core-hours per month and 15 GB of storage on GitHub Fr
 3. Wait ~2 minutes for the environment to build. The repo will already be cloned and ready to push/pull.
 4. **Important:** Codespaces auto-stops after 30 minutes of inactivity, but delete old codespaces once your work is pushed so you don't exceed the 20 GB storage limit.
 
+You can also use GitHub Codespaces in VSCode desktop by installing the `GitHub.codespaces` extension.
+
 ### Option B: Lab Staff & Local Workstations (Mac & Windows)
 Run an environment locally for free using Docker.
 1. Install **[Docker Desktop](https://docker.com)** (start the app so the Docker engine is running) and **[VS Code](https://code.visualstudio.com)**.
