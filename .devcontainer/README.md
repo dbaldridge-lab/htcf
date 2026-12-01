@@ -16,7 +16,7 @@ Free monthly quota is 120 core-hours per month and 15 GB of storage on GitHub Fr
 
 You can also use GitHub Codespaces in VSCode desktop by installing the `GitHub.codespaces` extension.
 
-### Option B: Lab Staff & Local Workstations (Mac & Windows)
+### Option B: Local Workstations (Mac & Windows)
 Run an environment locally for free using Docker.
 1. Install **[Docker Desktop](https://docker.com)** (start the app so the Docker engine is running) and **[VS Code](https://code.visualstudio.com)**.
 2. In VS Code, install the **Dev Containers** extension (`ms-vscode-remote.remote-containers`).
