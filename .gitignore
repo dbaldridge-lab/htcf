@@ -57,4 +57,3 @@ __pycache__/
 
 # Ignore figures
 figures/*
-*.png

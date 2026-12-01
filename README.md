@@ -53,6 +53,8 @@ This repository includes information about software, data organization, and comm
 
 [Getting Started](https://support.researchallofus.org/hc/en-us/articles/360039175232-Intro-to-the-All-of-Us-Researcher-Workbench)
 
+[Running a Legacy Notebook in Workbench 2.0](workbench_2_0.md)
+
 
 
 
