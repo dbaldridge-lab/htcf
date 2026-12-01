@@ -1,4 +1,4 @@
-# Quick Start (Zero-Setup Dev Environments)
+# Containerized Dev Environments
 
 Using containers allows all computational personel to run the exact same Python, R, and bioinformatics tools without managing dependencies on each computer. 
 
