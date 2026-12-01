@@ -21,20 +21,10 @@ find /scratch/path -type f -mtime +1 -exec touch {} \;
 du -sh /path/to/project_directory/
 ```
 
-### Globus Timer Options
+### Routinely backup data
 
-Use automated Globus transfers to regularly backup the results on scratch to long term storage.
+Use [automated Globus transfers](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md) to regularly backup the results to long term storage.
 
-1. Select the "Transfer & Timer Options" dropdown.
-2. Check the following options:
-   - sync - only transfer new or changed files
-   - preserve source file modification times
-   - encrypt transfer
-   - (optional) Disable success notification to avoid flooding your inbox
-3. Set Repeat to every 1 days
-4. end never (note: user setting up the timer will need to reauthenticate at least every 30 days for the timer to remain active)
-
-Note that if you move or rename files in a directory backed up using these options, both copies will be retained at the destination. 
 
 ### Data Compression
 Do not decompress .gz files unless absolutely necessary. Most bioinformatic tools accept gzipped files as input.
