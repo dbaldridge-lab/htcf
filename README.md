@@ -41,9 +41,9 @@ This repository includes information about software, data organization, and comm
 
 [Managing software using Conda](https://github.com/dbaldridge-lab/htcf/blob/main/conda.md)
 
-
-# <a name="documentslist"></a>Workflows
 [Nextflow HTCF config](https://github.com/finjasygo/nf-core_rnaseq_config/blob/master/docs/wustl_htcf.md)
+
+
 
 
 
