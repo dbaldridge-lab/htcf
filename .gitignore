@@ -1,10 +1,9 @@
-# Ignore data files (store on RIS)
+# Ignore data files
 *.csv
 *.tsv
 *.html
-*.json
 
-# Ignore genetic data (store on RIS)
+# Ignore genetic data
 data/*
 *.fasta
 *.fastq*

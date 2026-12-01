@@ -1,0 +1,21 @@
+## Quick Start (Zero-Setup Dev Environments)
+
+Using containers allows all computational personel to run the exact same Python, R, and bioinformatics tools without managing dependencies on each computer. See .devcontainer/devcontainer.json in this repo for an example `.devcontainer` configuration. 
+
+### Option A: WashU Students (GitHub Codespaces — Cloud)
+*Requires [GitHub Student Developer Pack](https://github.com) (free for WashU students).*
+1. Click the green **`<> Code`** button at the top of a project repo.
+2. Select the **Codespaces** tab and click **Create codespace on main**.
+3. Wait ~2 minutes for the environment to build. The repo will already be cloned and ready to push/pull.
+4. **Important:** Codespaces auto-stops after 30 minutes of inactivity, but delete old codespaces once your work is pushed so you don't exceed the 20 GB storage limit.
+
+### Option B: Lab Staff & Local Workstations (Mac & Windows)
+*Run locally for free using Docker.*
+1. Install **[Docker Desktop](https://docker.com)** (start the app so the Docker engine is running) and **[VS Code](https://visualstudio.com)**.
+2. In VS Code, install the **Dev Containers** extension (`ms-vscode-remote.remote-containers`).
+3. Open the VS Code Command Palette (`Cmd+Shift+P` on Mac / `Ctrl+Shift+P` on Windows), run **`Dev Containers: Clone Repository in Container Volume...`**, and paste this repository's GitHub URL.
+
+### Using AI Coding Agents (Codex / Claude Code)
+* **Authentication:** Sign in to the Codex or Claude Code sidebar extension, or add your `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` via GitHub Codespaces Secrets (for cloud) or a local `.env` file (never commit API keys).
+* **Reviewing Diffs:** Open the **Source Control** tab (`Cmd+Shift+G` / `Ctrl+Shift+G`) to inspect side-by-side diffs before committing changes.
+* **Data Security:** Never upload Protected Health Information (PHI), HIPAA data, or restricted human genomic data into Codespaces or external AI tools. Test scripts on synthetic/toy datasets here, and run full clinical/large datasets on WashU RIS.
