@@ -6,7 +6,7 @@ This repository includes information about software, data organization, and comm
 
 
 # <a name="documentslist"></a>Getting Started
-[Logging on and running jobs](https://github.com/dbaldridge-lab/htcf/blob/main/htcf_access.md)  
+[Running jobs on HTCF](https://github.com/dbaldridge-lab/htcf/blob/main/htcf_access.md)  
 
 [RIS Storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
 
@@ -17,6 +17,8 @@ This repository includes information about software, data organization, and comm
 [Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
 
 [git and Github](https://github.com/dbaldridge-lab/htcf/blob/main/version_control.md)
+
+[Containerized Development Environments](https://github.com/dbaldridge-lab/htcf/tree/main/.devcontainer)
 
 
 # <a name="documentslist"></a>General Use
