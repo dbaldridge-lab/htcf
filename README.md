@@ -6,22 +6,24 @@ This repository includes information about software, data organization, and comm
 
 
 # <a name="documentslist"></a>Getting Started
-[Running jobs on HTCF](https://github.com/dbaldridge-lab/htcf/blob/main/htcf_access.md)  
 
-[RIS Storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
+[Miscellaneous file storage](https://github.com/dbaldridge-lab/htcf/blob/main/ris_storage.md)
 
 [Configure your shell environment](https://github.com/dbaldridge-lab/htcf/blob/main/bashrc-howto.md)
 
 [VSCode Setup](https://github.com/dbaldridge-lab/htcf/blob/main/vscode.md)  
 
-[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
+[Containerized Development Environments](https://github.com/dbaldridge-lab/htcf/tree/main/.devcontainer)
 
 [git and Github](https://github.com/dbaldridge-lab/htcf/blob/main/version_control.md)
 
-[Containerized Development Environments](https://github.com/dbaldridge-lab/htcf/tree/main/.devcontainer)
+[Moving large files with Globus](https://github.com/dbaldridge-lab/htcf/blob/main/globus.md)
+
 
 
 # <a name="documentslist"></a>General Use
+
+[Running jobs on HTCF](https://github.com/dbaldridge-lab/htcf/blob/main/htcf_access.md)  
 
 [Tunneling to an interactive node to use the full set of VSCode features on the server](https://github.com/dbaldridge-lab/htcf/blob/main/tunneling.md)
 
